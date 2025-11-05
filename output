@@ -1,0 +1,55 @@
+--- Student Marks Analyzer ---
+1. Enter student marks manually
+2. Read marks from a CSV file
+3. Exit
+Enter your choice: 2
+Enter CSV file name (with .csv extension): results.csv
+
+--- Class Analysis ---        
+Top Score: 78.0
+Average Score: 78.00
+Pass Count: 2
+Fail Count: 0
+
+--- Pass/Fail Summary ---     
+Passed Students: Rohan , MOHIT
+Failed Students: None
+
+Name            Marks   Grade 
+------------------------------
+Rohan           78.0    C
+MOHIT           78.0    C
+
+Do you want to export results to CSV? (y/n): nn
+
+Do you want to analyze again? (y/n): y
+
+--- Student Marks Analyzer ---
+1. Enter student marks manually
+2. Read marks from a CSV file
+3. Exit
+Enter your choice: 1
+Enter number of students: 1
+Enter name of student 1: Sumit
+Enter marks for Sumit: 99
+
+--- Class Analysis ---
+Top Score: 99.0
+Average Score: 99.00
+Pass Count: 1
+Fail Count: 0
+
+--- Pass/Fail Summary ---
+Passed Students: Sumit
+Failed Students: None
+
+Name            Marks   Grade
+------------------------------
+Sumit           99.0    A
+
+Do you want to export results to CSV? (y/n): y
+
+Results exported successfully to results.csv
+
+Do you want to analyze again? (y/n): n
+Thank you for using the Student Marks Analyzer!
